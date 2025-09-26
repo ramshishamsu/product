@@ -1,0 +1,150 @@
+[
+  {
+    "id": 1,
+    "name": "Classic T-Shirt",
+    "price": 19.99,
+    "category": "Clothing",
+    "image": "https://media.istockphoto.com/id/1292427571/photo/blank-black-polo-shirt-mock-up-different-views.webp?a=1&b=1&s=612x612&w=0&k=20&c=xhIzKondqa4h5MmFjzM5p5gr8pGoc40cuauNp_tezgE="
+  },
+  {
+    "id": 2,
+    "name": "Wireless Headphones",
+    "price": 59.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1684703147716-014da6a31aa3?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2lyZWxlc3MlMjBoZWFkcGhvbmV8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+    "id": 3,
+    "name": "Running Shoes",
+    "price": 79.99,
+    "category": "Footwear",
+    "image": "https://images.unsplash.com/photo-1602593330926-30c90a271fa5?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fCUyMlJ1bm5pbmclMjBTaG9lc3xlbnwwfHwwfHx8MA%3D%3D"
+  },{
+     
+    "id": 4,
+    "name": "mobile",
+    "price": 11999.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1592899677977-9c10ca588bbd?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8bW9iaWxlfGVufDB8fDB8fHww"
+  
+  },{
+       "id": 5,
+    "name": "Ring",
+    "price": 99.99,
+    "category": "Jwellery",
+    "image": "https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmluZ3xlbnwwfHwwfHx8MA%3D%3D"
+  },{
+       "id": 6,
+    "name": "charger",
+    "price": 31999.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y2hhcmdlcnxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+   "id": 7,
+    "name": "watch",
+    "price": 1999.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1523170335258-f5ed11844a49?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8d2F0Y2h8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+   "id": 4,
+    "name": "Camera",
+    "price": 11999.99,
+    "category": "Clothing",
+    "image": "https://plus.unsplash.com/premium_photo-1663134149019-284682ece04c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2FtZXJhfGVufDB8fDB8fHww"
+  },
+  {
+       "id": 8,
+    "name": "bangle",
+    "price": 999.99,
+    "category": "Jwellery",
+    "image": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8YmFuZ2xlfGVufDB8fDB8fHww"
+  },
+  {
+       "id": 9,
+    "name": "kurti",
+    "price": 1999.99,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1741847639057-b51a25d42892?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a3VydGl8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+       "id": 10,
+    "name": "pant",
+    "price": 999.99,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8cGFudHxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+       "id": 11,
+    "name": "shirt",
+    "price": 799.99,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8c2hpcnR8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+       "id": 12,
+    "name": "Pen",
+    "price": 29.99,
+    "category": "Stationary",
+    "image": "https://images.unsplash.com/photo-1585336261022-680e295ce3fe?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cGVufGVufDB8fDB8fHww"
+  },
+  {
+       "id": 13,
+    "name": "book",
+    "price": 39.99,
+    "category": "Stationary",
+    "image": "https://plus.unsplash.com/premium_photo-1669652639337-c513cc42ead6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Ym9va3xlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+       "id": 14,
+    "name": "lunch box",
+    "price": 99.99,
+    "category": "Stationary",
+    "image": "https://plus.unsplash.com/premium_photo-1667389723440-dbbde959df52?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8bHVuY2glMjBib3h8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+       "id": 15,
+    "name": "laptop",
+    "price": 51999.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGxhcHRvcHxlbnwwfHwwfHx8MA%3D%3D"
+  },
+  {
+       "id": 16,
+    "name": "kids suit",
+    "price": 399.99,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1739047594847-19f66e6f2699?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8a2lkcyUyMHN1aXR8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+       "id": 17,
+    "name": "Toy Car",
+    "price": 9199.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1594787318286-3d835c1d207f?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8dG95JTIwY2FyfGVufDB8fDB8fHww"
+  },
+  {
+       "id": 18,
+    "name": "washing machine",
+    "price": 15999.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8d2FzaGluZyUyMG1hY2hpbmV8ZW58MHx8MHx8fDA%3D"
+  },
+  {
+       "id": 19,
+    "name": "fan",
+    "price": 3999.99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1555470100-1728256970aa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8ZmFufGVufDB8fDB8fHww"
+  },
+  {
+       "id": 20,
+    "name": "bag",
+    "price": 459.99,
+    "category": "Stationary",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTV8fGJhZ3xlbnwwfHwwfHx8MA%3D%3D"
+  }
+
+  
+]
